@@ -16,7 +16,7 @@
 1. Клонировать репозиторий:
 
    ```powershell
-   git clone <URL-этого-репозитория> "$HOME\git-skills"
+   git clone https://github.com/skysmoker/ecis-bitrix-wagtail-skills.git "$HOME\git-skills"
    ```
 
 2. Скопировать нужные скиллы в глобальную папку скиллов OpenCode:

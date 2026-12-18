@@ -62,7 +62,9 @@ description: "Перенос и синхронизация данных сайт
 
 ## Навык на другой машине
 
-Скилл — это просто папка с текстом, переносится копированием. Скопируйте папку `ecis-bitrix-wagtail`
+Скилл — это просто папка с текстом, переносится копированием (или клонированием репозитория
+`https://github.com/skysmoker/ecis-bitrix-wagtail-skills` и копированием `ecis-bitrix-wagtail` в `~/.config/opencode/skills/`).
+Скопируйте папку `ecis-bitrix-wagtail`
 в `~/.config/opencode/skills/` (Windows: `C:\Users\<пользователь>\.config\opencode\skills\`).
 После этого он появляется в списке скиллов OpenCode; перезапуск не нужен.
 
